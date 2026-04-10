@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>星轨人格图谱</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section id="intro" class="screen active">
+      <div class="intro-layout">
+        <div class="intro-copy">
+          <p class="kicker">NOVA PERSONALITY MAP</p>
+          <h1>测一测你的星轨人格。</h1>
+          <p class="intro-text">30 道日常选择题，看看你的能量、关系、行动、思维和意义感会拼成哪一种人格轨道。</p>
+          <div class="intro-actions">
+            <button id="startBtn" class="btn primary">开始测试</button>
+          </div>
+        </div>
+        <div class="intro-panel" aria-label="测试维度">
+          <div class="stat">
+            <strong>15</strong>
+            <span>个维度</span>
+          </div>
+          <div class="stat">
+            <strong>30</strong>
+            <span>道题</span>
+          </div>
+          <div class="stat">
+            <strong>16</strong>
+            <span>种结果</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="test" class="screen">
+      <div class="topbar">
+        <div class="progress" aria-label="答题进度"><span id="progressBar"></span></div>
+        <div id="progressText" class="progress-text">0 / 30</div>
+      </div>
+      <div id="questionList" class="question-list"></div>
+      <div class="bottom-actions">
+        <p id="testHint" class="hint">慢慢选，直觉通常比纠结更诚实。</p>
+        <div class="button-row">
+          <button id="backIntroBtn" class="btn secondary">返回</button>
+          <button id="submitBtn" class="btn primary" disabled>查看结果</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="result" class="screen">
+      <div class="result-grid">
+        <figure class="poster">
+          <img id="posterImage" src="" alt="" />
+          <figcaption id="posterCaption"></figcaption>
+        </figure>
+
+        <div class="result-main">
+          <p id="resultKicker" class="kicker">你的星轨人格</p>
+          <h2 id="resultTypeName"></h2>
+          <p id="matchBadge" class="match"></p>
+          <p id="resultDesc" class="result-desc"></p>
+        </div>
+      </div>
+
+      <section class="dim-section">
+        <h3>维度画像</h3>
+        <div id="dimList" class="dim-list"></div>
+      </section>
+
+      <section class="note">
+        <h3>轻拿轻放</h3>
+        <p>这是一份娱乐向人格测试，不用于医学、心理学诊断、招聘筛选或人生判决。你可以把它当成一面有点会开玩笑的小镜子。</p>
+      </section>
+
+      <div class="bottom-actions result-actions">
+        <button id="restartBtn" class="btn secondary">重新测试</button>
+        <button id="toTopBtn" class="btn primary">回到首页</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
